@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.log
+.vscode/
+backend/db.py
+backend/test_db.py
+backend/test_login.py
+backend/test_signup.py

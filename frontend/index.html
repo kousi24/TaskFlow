@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Stay Productive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1><span class="logo">✓</span> TaskFlow</h1>
+        <span id="userName" class="user-name"></span>
+        <nav>
+            <a href="#home" class="active">⌂ Home</a>
+            <a href="#about">ⓘ About</a>
+            <a href="#contact">✉ Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">✦ Your Smart Task Manager</span>
+
+                <h2>Stay Productive,<br>
+                    Get More <span>Done</span>
+                </h2>
+
+                <p>
+                    Organize your tasks, track your progress
+                    and achieve your goals with TaskFlow.
+                </p>
+
+                <a href="#taskInput" class="start-btn">
+                    Start Managing →
+                </a>
+            </div>
+
+            <div class="hero-art">
+                <div class="plant">🌿</div>
+                <div class="notebook">
+                    <h3>My Tasks</h3>
+                    <p>☑ Plan Tasks</p>
+                    <p>☑ Complete Tasks</p>
+                    <p>☑ Be Productive!</p>
+                </div>
+                <div class="clock">⏰</div>
+            </div>
+        </section>
+
+        <section class="dashboard">
+            <div class="stat-card total-card">
+                <div class="stat-icon">☷</div>
+                <div>
+                    <h2 id="totalCount">0</h2>
+                    <p>Total Tasks</p>
+                </div>
+            </div>
+
+            <div class="stat-card completed-card">
+                <div class="stat-icon">✓</div>
+                <div>
+                    <h2 id="completedCount">0</h2>
+                    <p>Completed</p>
+                </div>
+            </div>
+
+            <div class="stat-card pending-card">
+                <div class="stat-icon">⌛</div>
+                <div>
+                    <h2 id="pendingCount">0</h2>
+                    <p>Pending</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-container">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="✎  Enter your task..."
+            >
+
+            <select id="priority">
+                <option value="Low">⚑ Priority: Low</option>
+                <option value="Medium" selected>⚑ Priority: Medium</option>
+                <option value="High">⚑ Priority: High</option>
+            </select>
+
+            <button id="addTaskBtn">＋ Add Task</button>
+        </section>
+
+        <section class="tasks-panel" id="about">
+            <div class="tasks-heading">
+                <h2>☷ &nbsp; Your Tasks</h2>
+                <span>Keep going! 💜</span>
+            </div>
+
+            <div id="taskList"></div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        © 2026 TaskFlow. Stay Productive! 💜
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
